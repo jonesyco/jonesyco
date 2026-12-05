@@ -1,5 +1,3 @@
-# Hey there 👋
-
 My name is Jonathan. I work in telecom as a software engineer where I focus on building fast, reliable systems and understanding how complex ideas fit together. I care about thoughtful architecture, clear design, and tools that genuinely help the people who use them.
 
 Outside of work, I’m drawn to storytelling, I love painting and photography, and quiet adventures in nature. I live in Portland, Oregon with my cat, Naps, and spend a lot of time paddling around the local rivers.
